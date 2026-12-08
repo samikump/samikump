@@ -3,7 +3,7 @@
 ### Database Specialist | Programmer | Mathematician (MSc) | Learner
 
 * 🗄️ **What I do:** Architect databases and build projects blending *clean code* with *great user experience*.
-* 📐 **Background:** Master of Science in Mathematics with a focus on Algebra, Group Theory and Statistics.
+* 📐 **Background:** Master of Science in Mathematics with a focus on *Algebra*, *Group Theory* and *Statistics*.
 * 💻 **Languages:** Primarily coding in Java, alongside Python and JavaScript (with SQL or MySQL for databases).
 * 🌱 **Mindset:** I enjoy exploring and learning new tools, solving complex problems, and sharpening my craft.
 
