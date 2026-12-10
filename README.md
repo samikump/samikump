@@ -6,6 +6,7 @@
 * 📐 **Background:** Master of Science in Mathematics with a focus on *Algebra*, *Group Theory* and *Statistics*.
 * 💻 **Languages:** Primarily coding in Java, alongside Python and JavaScript (with SQL or MySQL for databases).
 * 🌱 **Mindset:** I enjoy exploring and learning new tools, solving complex problems, and sharpening my craft.
+* 🎯 **Hobbies:** I am passionate about *watching sports*, *listening to music* and *playing chess*.
 
 ---
 
