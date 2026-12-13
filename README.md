@@ -37,7 +37,7 @@
 <div>
   <div align="left">
     <img src="https://github-stats-extended.vercel.app/api?username=samikump&show_icons=true" height=195 alt="GitHub Stats" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=samikump" height=195 alt="Top Languages" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=samikump&disable_animations=true" height=195 alt="Top Languages" />
   </div>
 </div>
 
