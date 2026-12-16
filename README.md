@@ -34,12 +34,16 @@
 ---
 
 ### 📊 My GitHub Stats
-<div>
-  <div align="left">
-    <img src="https://github-stats-extended.vercel.app/api?username=samikump&show_icons=true" height=195 width="61.5%" alt="GitHub Stats" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=samikump" height=195 width="38.2%" alt="Top Languages" />
-  </div>
-</div>
+<table>
+  <tr>
+    <td width="61.8%">
+      <img src="https://github-stats-extended.vercel.app/api?username=samikump&show_icons=true" height=195 width="100%" alt="GitHub Stats" />
+    </td>
+    <td width="38.2%">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=samikump" height=195 width="100%" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
 ### 📫 Connect with Me
 
