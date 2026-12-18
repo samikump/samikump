@@ -36,8 +36,8 @@
 ### 📊 My GitHub Stats
 <div>
   <div align="left">
-    <img src="https://github-stats-extended.vercel.app/api?username=samikump&show_icons=true" width="61.5%" height=195 alt="GitHub Stats" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=samikump" width="38%" height=195 alt="Top Languages" />
+    <img src="https://github-stats-extended.vercel.app/api?username=samikump&show_icons=true&card_width=500" width="61.5%" height=195 alt="GitHub Stats" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=samikump&card_width=310" width="38%" height=195 alt="Top Languages" />
   </div>
 </div>
 
